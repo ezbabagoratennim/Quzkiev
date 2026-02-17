@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MALKIEV</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.container{
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.05);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 30px rgba(0,0,0,0.5);
+    animation: fadeIn 2s ease-in-out;
+}
+
+.logo{
+    font-size:40px;
+    font-weight:bold;
+    letter-spacing:4px;
+    margin-bottom:20px;
+    color:#00f2ff;
+    text-shadow:0 0 15px #00f2ff;
+}
+
+.content{
+    font-size:22px;
+    margin-top:20px;
+}
+
+.content span{
+    display:block;
+    margin:10px 0;
+    transition:0.3s;
+}
+
+.content span:hover{
+    color:#00f2ff;
+    transform:scale(1.1);
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+.footer{
+    margin-top:30px;
+    font-size:14px;
+    opacity:0.6;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <div class="logo">MALKIEV</div>
+    
+    <div class="content">
+        <span>KİEV</span>
+        <span>AFGAN</span>
+        <span>MAL</span>
+    </div>
+
+    <div class="footer">
+        © 2026 Malkiev - Modern Web Project
+    </div>
+</div>
+
+</body>
+</html>
